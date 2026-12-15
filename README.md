@@ -36,6 +36,7 @@ test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of t
 
 | Suite | Result | What it covers |
 |---|:---:|---|
+| **AI QA Architect** | 🟡 *open-sourcing soon* | AI QA assistant: requirements in, test plans and automation out. Runs in Docker |
 | [TestAnalysisAndAutomation-AgenticAI](https://github.com/yogeshwarkulkarni/TestAnalysisAndAutomation-AgenticAI) | ✅ | Multi-agent pipeline: pulls a Jira story over MCP, writes test scenarios and detailed cases, then generates Playwright tests, with a human-in-the-loop review step |
 | [PythonPlaywrightProjectAgentPGH](https://github.com/yogeshwarkulkarni/PythonPlaywrightProjectAgentPGH) | ✅ | AI agents explore a web app through Playwright MCP, write a test plan, then turn it into a Python Playwright + pytest suite with page objects and fixtures |
 | [api-automation-framework](https://github.com/yogeshwarkulkarni/api-automation-framework) | ✅ | Scalable API framework (pytest, requests, pydantic v2, jsonschema) on the Service Object Model, set up per environment and driven by a registry |
@@ -49,7 +50,6 @@ test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of t
 
 | Suite | Result | What it covers |
 |---|:---:|---|
-| **AI QA Architect** | 🟡 *open-sourcing soon* | AI QA assistant: requirements in, test plans and automation out. Runs in Docker |
 | [LangChain-Framework](https://github.com/yogeshwarkulkarni/LangChain-Framework) | ✅ | LangChain agents in TypeScript with tools, memory, middleware and RAG |
 | [playwright-project](https://github.com/yogeshwarkulkarni/playwright-project) | ✅ | AI-generated test plan plus a Playwright suite for a pizza-ordering app |
 
