@@ -31,6 +31,19 @@ test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of t
 ### 📂 Test suites
 
 <details open>
+<summary><b>⭐ Priority suites</b>: start here</summary>
+<br/>
+
+| Suite | Result | What it covers |
+|---|:---:|---|
+| [TestAnalysisAndAutomation-AgenticAI](https://github.com/yogeshwarkulkarni/TestAnalysisAndAutomation-AgenticAI) | ✅ | Multi-agent pipeline: pulls a Jira story over MCP, writes test scenarios and detailed cases, then generates Playwright tests, with a human-in-the-loop review step |
+| [PythonPlaywrightProjectAgentPGH](https://github.com/yogeshwarkulkarni/PythonPlaywrightProjectAgentPGH) | ✅ | AI agents explore a web app through Playwright MCP, write a test plan, then turn it into a Python Playwright + pytest suite with page objects and fixtures |
+| [api-automation-framework](https://github.com/yogeshwarkulkarni/api-automation-framework) | ✅ | Scalable API framework (pytest, requests, pydantic v2, jsonschema) on the Service Object Model, set up per environment and driven by a registry |
+| [PythonAPIAutomation](https://github.com/yogeshwarkulkarni/PythonAPIAutomation) | ✅ | Data-driven API tests with Python: payloads built from a SQL database |
+
+</details>
+
+<details open>
 <summary><b>🤖 AI &amp; agents</b>: where testing is heading</summary>
 <br/>
 
@@ -61,7 +74,6 @@ test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of t
 | Suite | Result | What it covers |
 |---|:---:|---|
 | [RestAssuredApiAutomation](https://github.com/yogeshwarkulkarni/RestAssuredApiAutomation) | ✅ | Java API test framework on REST Assured |
-| [PythonAPIAutomation](https://github.com/yogeshwarkulkarni/PythonAPIAutomation) | ✅ | Data-driven API tests with Python |
 | [k6LoadEndtoEnd](https://github.com/yogeshwarkulkarni/k6LoadEndtoEnd) | ✅ | Load test of a full user journey: register, log in, order |
 | [mock-api-json](https://github.com/yogeshwarkulkarni/mock-api-json) | ✅ | Mock payloads and JSON schema for contract checks |
 
