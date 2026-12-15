@@ -20,7 +20,7 @@ test_profile.py::test_role            PASSED   Senior SDET / QA Engineer
 test_profile.py::test_based_in        PASSED   San Jose, CA
 test_profile.py::test_current_focus   PASSED   AI agents that read specs, plan tests and write automation
 test_profile.py::test_toolbox         PASSED   Playwright · Selenium · REST Assured · Cucumber · k6
-test_profile.py::test_looking_for     PASSED   SDET / test automation roles · QA + AI collaborations
+test_profile.py::test_looking_for     PASSED   QA / SDET manager & test automation leadership roles · QA + AI collaborations
 test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of them
 
 ===================== 5 passed, 1 xfailed in 0.42s =============================
