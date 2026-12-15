@@ -1,75 +1,113 @@
-<h1 align="center">Hey, I'm Yogeshwar 👋</h1>
-
 <p align="center">
-  <b>Senior SDET / QA Engineer | AI-Driven Test Automation</b><br/>
-  Building test frameworks and AI-powered quality tools that make shipping software safer and faster
-</p>
-
----
-
-I'm a test automation engineer focused on:
-
-- 🤖 **AI in testing**: LLM agents that read requirements, plan tests and write automation
-- 🎭 **UI automation**: Playwright, Selenium and Page Object Model frameworks
-- 🔌 **API testing**: REST Assured, Python requests and pytest, contract and schema checks
-- ⚡ **Performance testing**: end-to-end load scenarios with k6
-- 🔁 **CI/CD quality gates**: GitHub Actions, Docker and reporting that teams actually read
-
-📍 San Jose, CA · 💼 Open to SDET and test automation roles · 💬 Happy to talk QA + AI
-
----
-
-### 🚀 Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **AI QA Architect** *(open-sourcing soon)* | AI-powered QA assistant that turns requirements into test plans and automation; runs in Docker | Python · LLMs · Docker |
-| [**LangChain-Framework**](https://github.com/yogeshwarkulkarni/LangChain-Framework) | LangChain agents with tools, memory, middleware and RAG | TypeScript · LangChain |
-| [**cardiofocus**](https://github.com/yogeshwarkulkarni/cardiofocus) | Automation suite for a medical device portal: Selenium UI with POM, REST API tests, pytest-html reports, email notification | Python · Selenium · pytest |
-| [**playwright-project**](https://github.com/yogeshwarkulkarni/playwright-project) | AI-assisted test plan and Playwright suite for a pizza-ordering web app: cart, orders, login and theme | Python · Playwright |
-| [**java-cucumber-bdd**](https://github.com/yogeshwarkulkarni/java-cucumber-bdd) | BDD framework with Cucumber 7 and JUnit 5, with CI on GitHub Actions | Java · Maven · Cucumber |
-| [**RestAssuredApiAutomation**](https://github.com/yogeshwarkulkarni/RestAssuredApiAutomation) | API test automation framework built on REST Assured | Java · REST Assured |
-| [**k6LoadEndtoEnd**](https://github.com/yogeshwarkulkarni/k6LoadEndtoEnd) | End-to-end load test: register, log in and order flow with checks | JavaScript · k6 |
-| [**sdet-job-radar**](https://github.com/yogeshwarkulkarni/sdet-job-radar) | Live job board that pulls SDET and QA openings from the JSearch API | HTML · JavaScript |
-| [**yogeshwarkulkarnipage**](https://github.com/yogeshwarkulkarni/yogeshwarkulkarnipage) | A profile that updates itself daily through a GitHub Action | HTML · Python · Actions |
-
----
-
-### 🛠️ Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,java,js,ts,nodejs,selenium,docker,githubactions,git,postman,jenkins,mysql,vscode,idea&perline=14" alt="Tech stack" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber" />
-  <img src="https://img.shields.io/badge/REST%20Assured-5A9E3A?style=for-the-badge&logoColor=white" alt="REST Assured" />
-  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-</p>
-
----
-
-### 🔗 Links
-
-<p>
-  <a href="https://www.linkedin.com/in/yogeshwar-kulkarni-b35b3610/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/yogeshwarkulkarni"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/yogeshwarkulkarni/sdet-job-radar"><img src="https://img.shields.io/badge/SDET%20Job%20Radar-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SDET Job Radar" /></a>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yogeshwarkulkarni&show_icons=true&count_private=true&theme=dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=yogeshwarkulkarni&theme=dark&hide_border=true" alt="GitHub streak" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2EAD33&center=true&vCenter=true&width=620&lines=%24+pytest+yogeshwar%2F+--verbose;Senior+SDET+%C2%B7+AI-Driven+Test+Automation;I+break+software+so+users+don't+have+to;Teaching+AI+agents+to+write+tests" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshwarkulkarni&layout=compact&langs_count=8&theme=dark&hide_border=true" alt="Top languages" />
+  <img src="https://img.shields.io/badge/build-passing-2EAD33?style=flat-square" alt="build passing" />
+  <img src="https://img.shields.io/badge/coverage-UI%20%7C%20API%20%7C%20Load%20%7C%20AI-2EAD33?style=flat-square" alt="coverage" />
+  <img src="https://img.shields.io/badge/flaky%20tests-0%20tolerated-critical?style=flat-square" alt="flaky tests" />
+  <img src="https://img.shields.io/badge/location-San%20Jose%2C%20CA-informational?style=flat-square" alt="location" />
 </p>
+
+### 🧪 Test run: `whoami`
+
+```text
+============================= test session starts ==============================
+platform yogeshwar -- QA engineer, SDET, AI tinkerer
+collected 6 items
+
+test_profile.py::test_role            PASSED   Senior SDET / QA Engineer
+test_profile.py::test_based_in        PASSED   San Jose, CA
+test_profile.py::test_current_focus   PASSED   AI agents that read specs, plan tests and write automation
+test_profile.py::test_toolbox         PASSED   Playwright · Selenium · REST Assured · Cucumber · k6
+test_profile.py::test_looking_for     PASSED   SDET / test automation roles · QA + AI collaborations
+test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of them
+
+===================== 5 passed, 1 xfailed in 0.42s =============================
+```
+
+---
+
+### 📂 Test suites
+
+<details open>
+<summary><b>🤖 AI &amp; agents</b>: where testing is heading</summary>
+<br/>
+
+| Suite | Result | What it covers |
+|---|:---:|---|
+| **AI QA Architect** | 🟡 *open-sourcing soon* | AI QA assistant: requirements in, test plans and automation out. Runs in Docker |
+| [LangChain-Framework](https://github.com/yogeshwarkulkarni/LangChain-Framework) | ✅ | LangChain agents in TypeScript with tools, memory, middleware and RAG |
+| [playwright-project](https://github.com/yogeshwarkulkarni/playwright-project) | ✅ | AI-generated test plan plus a Playwright suite for a pizza-ordering app |
+
+</details>
+
+<details open>
+<summary><b>🎭 UI automation</b></summary>
+<br/>
+
+| Suite | Result | What it covers |
+|---|:---:|---|
+| [cardiofocus](https://github.com/yogeshwarkulkarni/cardiofocus) | ✅ | Medical device portal: Selenium with Page Object Model, REST checks, pytest-html reports, email alerts |
+| [java-cucumber-bdd](https://github.com/yogeshwarkulkarni/java-cucumber-bdd) | ✅ | BDD with Cucumber 7 and JUnit 5, running in CI on GitHub Actions |
+| [PythonProjectPlaywright](https://github.com/yogeshwarkulkarni/PythonProjectPlaywright) | ✅ | End-to-end ordering flows in Playwright with Python |
+
+</details>
+
+<details>
+<summary><b>🔌 API &amp; ⚡ performance</b></summary>
+<br/>
+
+| Suite | Result | What it covers |
+|---|:---:|---|
+| [RestAssuredApiAutomation](https://github.com/yogeshwarkulkarni/RestAssuredApiAutomation) | ✅ | Java API test framework on REST Assured |
+| [PythonAPIAutomation](https://github.com/yogeshwarkulkarni/PythonAPIAutomation) | ✅ | Data-driven API tests with Python |
+| [k6LoadEndtoEnd](https://github.com/yogeshwarkulkarni/k6LoadEndtoEnd) | ✅ | Load test of a full user journey: register, log in, order |
+| [mock-api-json](https://github.com/yogeshwarkulkarni/mock-api-json) | ✅ | Mock payloads and JSON schema for contract checks |
+
+</details>
+
+<details>
+<summary><b>🛠️ Side builds</b></summary>
+<br/>
+
+| Suite | Result | What it covers |
+|---|:---:|---|
+| [sdet-job-radar](https://github.com/yogeshwarkulkarni/sdet-job-radar) | ✅ | Live board of SDET and QA openings from the JSearch API |
+| [yogeshwarkulkarnipage](https://github.com/yogeshwarkulkarni/yogeshwarkulkarnipage) | ✅ | A page that rewrites itself every day with a GitHub Action |
+
+</details>
+
+---
+
+### 🧰 Fixtures (what I set up before every run)
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,nodejs,selenium,docker,githubactions,jenkins,postman,git,mysql&theme=dark" alt="Tools" />
+</p>
+
+`Playwright` · `pytest` · `Cucumber` · `REST Assured` · `k6` · `LangChain` · `Maven` · `Page Object Model` · `BDD` · `CI quality gates`
+
+---
+
+### 📈 Coverage report
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yogeshwarkulkarni&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=2EAD33&icon_color=2EAD33&text_color=c9d1d9&custom_title=Execution%20summary" alt="Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshwarkulkarni&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=2EAD33&text_color=c9d1d9&custom_title=Languages%20under%20test" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yogeshwarkulkarni&bg_color=0d1117&color=c9d1d9&line=2EAD33&point=ffffff&area=true&hide_border=true&custom_title=Commit%20activity" alt="Activity graph" />
+</p>
+
+---
+
+### 🐞 Found a bug? Open an issue
+
+<p>
+  <a href="https://www.linkedin.com/in/yogeshwar-kulkarni-b35b3610/"><img src="https://img.shields.io/badge/Report%20to-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/yogeshwarkulkarni?tab=repositories"><img src="https://img.shields.io/badge/Browse-All%20repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+</p>
+
+<p align="center"><sub><code>exit code 0</code>: all checks green. Thanks for visiting ✅</sub></p>
