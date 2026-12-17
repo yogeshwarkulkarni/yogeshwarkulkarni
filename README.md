@@ -36,7 +36,7 @@ test_profile.py::test_flaky_tests     XFAIL    still hunting every last one of t
 
 | Suite | Result | What it covers |
 |---|:---:|---|
-| [AI QA Architect](https://github.com/yogeshwarkulkarni/ai-qa-architect) | ✅ | AI QA assistant: requirements in, test plans and automation out. Runs in Docker · AGPL-3.0 |
+| [AI QA Architect](https://github.com/yogeshwarkulkarni/ai-qa-architect) | ✅ | AI QA assistant with a web UI: requirements in, test plans and automation out. Runs in Docker · AGPL-3.0 |
 | [claude-qa-skills](https://github.com/yogeshwarkulkarni/claude-qa-skills) | ✅ | Framework-agnostic Claude Code skills for QA teams: add API endpoint tests, write Playwright POM tests, triage failing runs. Install as a plugin |
 | [TestAnalysisAndAutomation-AgenticAI](https://github.com/yogeshwarkulkarni/TestAnalysisAndAutomation-AgenticAI) | ✅ | Multi-agent pipeline: pulls a Jira story over MCP, writes test scenarios and detailed cases, then generates Playwright tests, with a human-in-the-loop review step |
 | [PythonPlaywrightProjectAgentPGH](https://github.com/yogeshwarkulkarni/PythonPlaywrightProjectAgentPGH) | ✅ | AI agents explore a web app through Playwright MCP, write a test plan, then turn it into a Python Playwright + pytest suite with page objects and fixtures |
